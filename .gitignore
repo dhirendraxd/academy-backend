@@ -1,1 +1,93 @@
+# Laravel - Environment Variables (CRITICAL: Never commit!)
 .env
+.env.backup
+.env.production
+.env.local
+.env.*.local
+*.env
+!.env.example
+
+# API Keys, Tokens & Secrets
+oauth-private.key
+oauth-public.key
+*.pem
+*.key
+*.cert
+*.p12
+secrets/
+.secrets
+
+# Laravel Storage & Cache
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/logs/*
+!/storage/framework/.gitignore
+!/storage/framework/cache/.gitignore
+!/storage/framework/sessions/.gitignore
+!/storage/framework/testing/.gitignore
+!/storage/framework/views/.gitignore
+!/storage/logs/.gitignore
+
+# Laravel Mix / Vite
+/public/build
+/public/css
+/public/js
+/public/mix-manifest.json
+/public/hot
+
+# Composer
+/vendor
+composer.phar
+auth.json
+
+# Database Files (SENSITIVE)
+*.sqlite
+*.sqlite3
+*.db
+/database/*.sqlite
+/database/*.db
+/database/*.sqlite3
+
+# IDE Files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+storage/logs/*.log
+
+# Testing
+.phpunit.result.cache
+.phpunit.cache
+/coverage
+
+# OS Files
+.DS_Store
+Thumbs.db
+.Trashes
+ehthumbs.db
+
+# Backup Files
+*.bak
+*.backup
+*.old
+*~
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
